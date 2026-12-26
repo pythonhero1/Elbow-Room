@@ -4,6 +4,8 @@ A concept website for a made-up Pilates studio, by [Oderinde Stephen](https://od
 
 ![The words Make room stretched wide behind a person raising their arms](docs/room.jpg)
 
+[Live site](https://elbow-room-gules.vercel.app) · [Case study and walkthrough](https://elbow-room-gules.vercel.app/case-study/)
+
 ## What to try
 
 - **Hold your breath:** the button on the first screen pauses the breathing letters.
